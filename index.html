@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GANA 4 Impact helps NGOs and mission-driven organizations implement simple systems for data, automation, and impact measurement. Book a free Impact Systems Audit.">
+    <title>GANA 4 Impact - Systems for Mission-Driven Organizations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "GANA 4 Impact",
+      "description": "Helping mission-driven organizations work smarter with data, systems and automation",
+      "url": "https://gana4impact.com",
+      "logo": "https://gana4impact.com/logo.png",
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Mariana Barreto",
+          "jobTitle": "Growth and Marketing Specialist"
+        },
+        {
+          "@type": "Person",
+          "name": "Ana Paula",
+          "jobTitle": "Impact Analyst"
+        },
+        {
+          "@type": "Person",
+          "name": "Cedric de Schaut",
+          "jobTitle": "Head of Data and AI"
+        }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Impact Systems Consulting",
+      "provider": {
+        "@type": "Organization",
+        "name": "GANA 4 Impact"
+      },
+      "areaServed": "Global",
+      "audience": "NGOs, Social Enterprises, Impact Organizations"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does GANA 4 Impact do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GANA 4 Impact helps mission-driven organizations implement practical systems for data management, workflow automation, and impact measurement. We work with NGOs, social enterprises, and foundations to reduce manual work and improve operational efficiency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is this service for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our services are designed for NGOs, social enterprises, impact startups, foundations, and volunteer-driven organizations that want to work more efficiently and focus on creating impact rather than managing manual processes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens during the Impact Systems Audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "During the free 30-minute Impact Systems Audit, we analyze your current workflows, tools, and data processes. We identify inefficiencies and opportunities for automation, and provide practical recommendations tailored to your organization's needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can GANA help automate volunteer onboarding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! We specialize in automating repetitive tasks like volunteer onboarding. We can help you create streamlined processes that reduce onboarding time, improve the volunteer experience, and free up your team to focus on mission-critical work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can GANA help measure program impact?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. We help organizations transform their data into actionable insights through impact dashboards, measurement frameworks, and program evaluation tools. This makes it easier to track progress, report to donors, and make data-informed decisions."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dbeafe 100%);
+        }
+
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-link {
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: #10b981;
+        }
+
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(16, 185, 129, 0.3);
+        }
+
+        .flow-arrow {
+            color: #10b981;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-xl font-bold text-gray-900">
+                        GANA <span class="text-green-600">4 Impact</span>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-green-600 font-medium">Home</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-green-600 font-medium">Services</a>
+                    <a href="#impact-stories" class="nav-link text-gray-700 hover:text-green-600 font-medium">Impact Stories</a>
+                    <a href="#who-we-help" class="nav-link text-gray-700 hover:text-green-600 font-medium">Who We Help</a>
+                    <a href="#leaders" class="nav-link text-gray-700 hover:text-green-600 font-medium">Leaders</a>
+                    <a href="#book-audit" class="bg-green-600 text-white px-6 py-2 rounded-lg font-semibold cta-button hover:bg-green-700">
+                        Book Free Audit Session
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-gray-700 hover:text-green-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="gradient-bg py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        Help your organization focus on impact — not manual work.
+                    </h1>
+                    <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                        GANA 4 Impact helps NGOs and mission-driven organizations implement simple systems for data, automation, and impact measurement so teams can focus on the work that truly matters.
+                    </p>
+
+                    <div class="mb-6">
+                        <a href="#book-audit" class="inline-block bg-green-600 text-white px-8 py-4 rounded-lg font-semibold text-lg cta-button hover:bg-green-700">
+                            Book a Free Impact Systems Audit
+                        </a>
+                        <p class="text-sm text-gray-600 mt-3">
+                            Free • 30 minutes • No commitment
+                        </p>
+                    </div>
+
+                    <p class="text-sm text-gray-600 flex items-center">
+                        <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                        Trusted by communities, NGOs and impact organizations
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-2xl p-8">
+                    <div class="space-y-6">
+                        <div class="bg-gradient-to-r from-green-50 to-blue-50 p-6 rounded-lg">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-chart-line text-green-600 text-2xl mr-3"></i>
+                                <h3 class="font-semibold text-gray-900">Impact Dashboards</h3>
+                            </div>
+                            <div class="h-2 bg-green-200 rounded-full">
+                                <div class="h-2 bg-green-600 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-blue-50 to-green-50 p-6 rounded-lg">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-robot text-blue-600 text-2xl mr-3"></i>
+                                <h3 class="font-semibold text-gray-900">Automation Workflows</h3>
+                            </div>
+                            <div class="flex space-x-2">
+                                <div class="flex-1 h-12 bg-blue-200 rounded flex items-center justify-center text-xs">Collect</div>
+                                <div class="flex-1 h-12 bg-blue-300 rounded flex items-center justify-center text-xs">Process</div>
+                                <div class="flex-1 h-12 bg-blue-400 rounded flex items-center justify-center text-xs text-white">Report</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-green-50 to-blue-50 p-6 rounded-lg">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-users text-green-600 text-2xl mr-3"></i>
+                                <h3 class="font-semibold text-gray-900">Team Collaboration</h3>
+                            </div>
+                            <div class="flex -space-x-2">
+                                <div class="w-10 h-10 rounded-full bg-green-400 border-2 border-white"></div>
+                                <div class="w-10 h-10 rounded-full bg-blue-400 border-2 border-white"></div>
+                                <div class="w-10 h-10 rounded-full bg-purple-400 border-2 border-white"></div>
+                                <div class="w-10 h-10 rounded-full bg-gray-300 border-2 border-white flex items-center justify-center text-xs">+12</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="bg-white py-12 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-sm text-gray-500 mb-8 uppercase tracking-wide">Trusted by</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-60">
+                <div class="text-2xl font-bold text-gray-700">She Loves Data</div>
+                <div class="text-2xl font-bold text-gray-700">Muevetex</div>
+                <div class="text-2xl font-bold text-gray-700">Le Wagon</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE PROBLEM -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Many mission-driven teams are stuck in manual work.
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift">
+                    <div class="w-14 h-14 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-table text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Volunteers managed in multiple spreadsheets</h3>
+                    <p class="text-gray-600">Scattered data makes it hard to track engagement and coordinate effectively.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift">
+                    <div class="w-14 h-14 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-puzzle-piece text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Impact data scattered across tools</h3>
+                    <p class="text-gray-600">Disconnected systems make it difficult to see the full picture of your impact.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-clock text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Reporting for donors takes too much time</h3>
+                    <p class="text-gray-600">Manual report creation pulls your team away from mission-critical work.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift">
+                    <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-users-slash text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Small teams overwhelmed by operations</h3>
+                    <p class="text-gray-600">Limited resources mean every hour spent on admin is an hour not spent on impact.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-bar text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Lack of clear dashboards for decision making</h3>
+                    <p class="text-gray-600">Without visibility into key metrics, strategic decisions become guesswork.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR APPROACH -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Systems that support impact.
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    GANA 4 Impact helps organizations work smarter through practical systems and automation.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-sync text-green-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Automate repetitive workflows</h3>
+                            <p class="text-gray-600">Free your team from manual tasks so they can focus on what matters most.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-database text-blue-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Organize your data</h3>
+                            <p class="text-gray-600">Bring all your information together in one place for easy access and analysis.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-lightbulb text-purple-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Improve decision-making with analytics</h3>
+                            <p class="text-gray-600">Turn your data into insights that guide strategic choices.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-chart-line text-green-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Create dashboards for reporting impact</h3>
+                            <p class="text-gray-600">Visualize your progress and share results with stakeholders effortlessly.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-cogs text-blue-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Build simple operational systems</h3>
+                            <p class="text-gray-600">Implement processes that scale with your organization's growth.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-blue-50 p-12 rounded-2xl">
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center">
+                                <i class="fas fa-clipboard-list text-green-600 text-2xl mr-4"></i>
+                                <span class="font-semibold text-gray-900">Data Collection</span>
+                            </div>
+                        </div>
+
+                        <div class="text-center flow-arrow">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center">
+                                <i class="fas fa-magic text-blue-600 text-2xl mr-4"></i>
+                                <span class="font-semibold text-gray-900">Automated Workflows</span>
+                            </div>
+                        </div>
+
+                        <div class="text-center flow-arrow">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center">
+                                <i class="fas fa-server text-purple-600 text-2xl mr-4"></i>
+                                <span class="font-semibold text-gray-900">Organized Database</span>
+                            </div>
+                        </div>
+
+                        <div class="text-center flow-arrow">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center">
+                                <i class="fas fa-chart-pie text-green-600 text-2xl mr-4"></i>
+                                <span class="font-semibold text-gray-900">Impact Dashboard</span>
+                            </div>
+                        </div>
+
+                        <div class="text-center flow-arrow">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-green-600 to-blue-600 p-6 rounded-xl shadow-lg">
+                            <div class="flex items-center text-white">
+                                <i class="fas fa-check-circle text-2xl mr-4"></i>
+                                <span class="font-semibold">Better Decisions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    How we support impact organizations
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover-lift">
+                    <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-search text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Impact Systems Audit</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Analyze current workflows, tools, and data processes. Identify inefficiencies and opportunities for automation.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover-lift">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-bolt text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Workflow Automation</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Implement simple automations that reduce repetitive tasks such as onboarding volunteers, managing applications, and organizing program data.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover-lift">
+                    <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-bar text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Data for Impact</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Transform your data into actionable insights with dashboards, impact measurement frameworks, and program evaluation tools.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT STORIES -->
+    <section id="impact-stories" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Real Impact
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Case Study 1 -->
+                <div class="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-2xl hover-lift">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">She Loves Data</h3>
+                        <p class="text-gray-600 italic">A global NGO empowering women in AI and data</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2 flex items-center">
+                                <i class="fas fa-exclamation-circle text-red-500 mr-2"></i>
+                                Challenge
+                            </h4>
+                            <p class="text-gray-700">Manual volunteer onboarding process was time-consuming and inconsistent.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2 flex items-center">
+                                <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                                Solution
+                            </h4>
+                            <p class="text-gray-700">Automated onboarding workflows with integrated communication and tracking systems.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2 flex items-center">
+                                <i class="fas fa-trophy text-green-600 mr-2"></i>
+                                Result
+                            </h4>
+                            <p class="text-gray-700 font-semibold">Reduced onboarding time by 40% and improved the volunteer experience.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl hover-lift">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Muevetex</h3>
+                        <p class="text-gray-600 italic">Mobility platform with more than 43,000 active users</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2 flex items-center">
+                                <i class="fas fa-exclamation-circle text-red-500 mr-2"></i>
+                                Challenge
+                            </h4>
+                            <p class="text-gray-700">Large user base with untapped insights for product improvement.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2 flex items-center">
+                                <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                                Solution
+                            </h4>
+                            <p class="text-gray-700">Implemented data analysis framework to identify user patterns and needs.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2 flex items-center">
+                                <i class="fas fa-trophy text-green-600 mr-2"></i>
+                                Result
+                            </h4>
+                            <p class="text-gray-700 font-semibold">Identified key product improvements to better serve their community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO WE WORK WITH -->
+    <section id="who-we-help" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Organizations we support
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-hands-helping text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">NGOs</h3>
+                    <p class="text-gray-600">Organizations working to create positive social change.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-rocket text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Social Enterprises</h3>
+                    <p class="text-gray-600">Businesses balancing profit with social impact.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift text-center">
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-landmark text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Foundations</h3>
+                    <p class="text-gray-600">Grant-making organizations supporting communities.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift text-center">
+                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-seedling text-yellow-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Impact Startups</h3>
+                    <p class="text-gray-600">Early-stage ventures focused on solving social problems.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-lift text-center">
+                    <div class="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-red-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Volunteer-Driven Communities</h3>
+                    <p class="text-gray-600">Groups powered by passionate volunteers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY GANA 4 IMPACT -->
+    <section class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-green-50 to-blue-50 p-12 rounded-2xl">
+                <div class="text-center mb-8">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                        Why GANA 4 Impact
+                    </h2>
+                </div>
+
+                <div class="space-y-6 text-center">
+                    <p class="text-xl text-gray-700 leading-relaxed">
+                        We focus on <span class="font-semibold text-green-600">practical systems</span> — not complex technology.
+                    </p>
+
+                    <p class="text-xl text-gray-700 leading-relaxed">
+                        Our goal is to help mission-driven teams reduce operational work and focus on creating real impact.
+                    </p>
+
+                    <div class="pt-6 flex justify-center space-x-8">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-green-600 mb-2">40%</div>
+                            <div class="text-gray-600">Time Saved</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">100%</div>
+                            <div class="text-gray-600">Mission-Focused</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-purple-600 mb-2">∞</div>
+                            <div class="text-gray-600">Impact Potential</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERS -->
+    <section id="leaders" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Our Team Behind GANA
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Mariana Barreto -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover-lift">
+                    <div class="w-32 h-32 bg-gradient-to-br from-green-400 to-blue-400 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <i class="fas fa-user text-white text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">Mariana Barreto</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                      Growth and Marketing Specialist with extensive experience in the EduTech Sector and supporting social impact organizations and innovation ecosystems.
+                    </p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                      Data Analytics and Automations instructor. And women in Tech and Data Ambassador for WiDs (By Stanford University) and She Loves Data.
+                    </p>
+
+                </div>
+
+                <!-- Ana Paula -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover-lift">
+                    <div class="w-32 h-32 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <i class="fas fa-user text-white text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">Ana Paula</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Impact analyst with experience in research and impact measurement across organizations such as World Vision Mexico, Addenbrooke's Charitable Trust and the University of York.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Specialized in data analysis, indicator development and program evaluation to strengthen decision making and maximize impact.
+                    </p>
+                </div>
+
+                <!-- Cedric de Schaut -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover-lift">
+                    <div class="w-32 h-32 bg-gradient-to-br from-blue-400 to-indigo-400 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <i class="fas fa-user text-white text-5xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">Cedric de Schaut</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Head of Data and AI at Firgun Ventures Capital.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Lead AI instructor, best-selling author and Generative AI content creator.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="book-audit" class="py-20 bg-gradient-to-br from-green-600 to-blue-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
+                Let your team focus on impact.
+            </h2>
+            <p class="text-xl text-white mb-8 leading-relaxed opacity-90">
+                In a short session we will identify practical ways your organization can simplify operations, organize data and improve impact measurement.
+            </p>
+
+            <div class="mb-6">
+                <a href="#contact" class="inline-block bg-white text-green-600 px-10 py-5 rounded-lg font-bold text-lg cta-button hover:bg-gray-100 shadow-xl">
+                    Book your Free Impact Systems Audit
+                </a>
+                <p class="text-sm text-white mt-4 opacity-90">
+                    <i class="fas fa-clock mr-2"></i>
+                    Limited number of sessions available each month
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Frequently Asked Questions
+                </h2>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">What does GANA 4 Impact do?</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        GANA 4 Impact helps mission-driven organizations implement practical systems for data management, workflow automation, and impact measurement. We work with NGOs, social enterprises, and foundations to reduce manual work and improve operational efficiency.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Who is this service for?</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Our services are designed for NGOs, social enterprises, impact startups, foundations, and volunteer-driven organizations that want to work more efficiently and focus on creating impact rather than managing manual processes.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">What happens during the Impact Systems Audit?</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        During the free 30-minute Impact Systems Audit, we analyze your current workflows, tools, and data processes. We identify inefficiencies and opportunities for automation, and provide practical recommendations tailored to your organization's needs.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Can GANA help automate volunteer onboarding?</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Yes! We specialize in automating repetitive tasks like volunteer onboarding. We can help you create streamlined processes that reduce onboarding time, improve the volunteer experience, and free up your team to focus on mission-critical work.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Can GANA help measure program impact?</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Absolutely. We help organizations transform their data into actionable insights through impact dashboards, measurement frameworks, and program evaluation tools. This makes it easier to track progress, report to donors, and make data-informed decisions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">GANA <span class="text-green-400">4 Impact</span></h3>
+                    <p class="text-gray-400">
+                        Systems for organizations creating positive change.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-green-400 transition">Services</a></li>
+                        <li><a href="#impact-stories" class="text-gray-400 hover:text-green-400 transition">Impact Stories</a></li>
+                        <li><a href="#who-we-help" class="text-gray-400 hover:text-green-400 transition">Who We Help</a></li>
+                        <li><a href="#leaders" class="text-gray-400 hover:text-green-400 transition">Leaders</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-green-400 transition flex items-center">
+                                <i class="fab fa-linkedin mr-2"></i> LinkedIn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:contact@gana4impact.com" class="text-gray-400 hover:text-green-400 transition flex items-center">
+                                <i class="fas fa-envelope mr-2"></i> Email
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#contact" class="text-gray-400 hover:text-green-400 transition flex items-center">
+                                <i class="fas fa-phone mr-2"></i> Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 GANA 4 Impact. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
